@@ -60,7 +60,7 @@
 // @namespace https://github.com/bradenglund/privacy-redirector
 // @author Ahmet Arda Kavakcı
 // @license GPLv3
-// @version 2026.12.07
+// @version 2026.12.08
 // @downloadURL
 // https://raw.githubusercontent.com/bradenglund/privacy-redirector/main/privacy-redirector.user.js
 // @supportURL https://github.com/bradenglund/privacy-redirector
@@ -316,6 +316,7 @@ const Instances = {
   libreddit: [
     "safereddit.com",
     "redlib.catsarch.com",
+    "redlib.r4fo.com",
     "redlib.cow.rip",
     "redlib.nadeko.net",
     "redlib.reallyaweso.me",
@@ -323,7 +324,6 @@ const Instances = {
     "redlib.hbubli.cc",
     "redlib.utilibre.org",
     "reddit.jeremyh.xyz",
-    "redlib.zanity.net",
   ],
   libremdb: [
     "libremdb.iket.me",
@@ -567,9 +567,7 @@ const Instances = {
     "search.privacyredirect.com",
     "search.rhscz.eu",
     "search.rowie.at",
-    "search.seddens.net",
     "search.serpensin.com",
-    "search.spiralab.org",
     "search.undertale.uk",
     "search.unredacted.org",
     "search.utilibre.org",
@@ -584,6 +582,7 @@ const Instances = {
     "searx.oloke.xyz",
     "searx.ononoki.org",
     "searx.party",
+    "searx.rajimayur.me",
     "searx.redgarden.cv",
     "searx.rhscz.eu",
     "searx.ro",
@@ -612,6 +611,7 @@ const Instances = {
     "www.gruble.de",
     "www.isci.si",
     "xka.cz",
+    "auth.seddens.net",
   ],
   hackernews: {
     better: "better-hackernews.vercel.app",
