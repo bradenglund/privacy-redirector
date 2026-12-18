@@ -60,7 +60,7 @@
 // @namespace https://github.com/bradenglund/privacy-redirector
 // @author Ahmet Arda Kavakcı
 // @license GPLv3
-// @version 2026.12.17
+// @version 2026.12.18
 // @downloadURL
 // https://raw.githubusercontent.com/bradenglund/privacy-redirector/main/privacy-redirector.user.js
 // @supportURL https://github.com/bradenglund/privacy-redirector
@@ -320,8 +320,10 @@ const Instances = {
     "redlib.nadeko.net",
     "redlib.reallyaweso.me",
     "redlib.privadency.com",
+    "redlib.tiekoetter.com",
     "redlib.hbubli.cc",
     "redlib.utilibre.org",
+    "reddit.jeremyh.xyz",
   ],
   libremdb: [
     "libremdb.iket.me",
@@ -560,7 +562,6 @@ const Instances = {
     "search.lumy.live",
     "search.minus27315.dev",
     "search.misttechnologies.net",
-    "search.mizuki.st",
     "search.pereira.is",
     "search.pi.vps.pw",
     "search.privacyredirect.com",
@@ -610,6 +611,7 @@ const Instances = {
     "www.gruble.de",
     "www.isci.si",
     "xka.cz",
+    "search.mizuki.st/.well-known/wisteria/forward_auth/challenge",
     "auth.seddens.net",
   ],
   hackernews: {
