@@ -60,7 +60,7 @@
 // @namespace https://github.com/bradenglund/privacy-redirector
 // @author Ahmet Arda Kavakcı
 // @license GPLv3
-// @version 2026.12.25
+// @version 2026.12.26
 // @downloadURL
 // https://raw.githubusercontent.com/bradenglund/privacy-redirector/main/privacy-redirector.user.js
 // @supportURL https://github.com/bradenglund/privacy-redirector
@@ -303,7 +303,6 @@ const Instances = {
   ],
   piped: [
     "adminforge.de",
-    "piped.ducks.party",
     "piped.private.coffee",
   ],
   libmedium: [
@@ -314,11 +313,10 @@ const Instances = {
     "libmedium.ducks.party",
   ],
   libreddit: [
-    "redlib.r4fo.com",
+    "redlib.catsarch.com",
     "redlib.cow.rip",
     "redlib.nadeko.net",
     "redlib.privadency.com",
-    "redlib.tiekoetter.com",
     "redlib.hbubli.cc",
     "redlib.utilibre.org",
   ],
