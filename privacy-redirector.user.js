@@ -60,7 +60,7 @@
 // @namespace https://github.com/bradenglund/privacy-redirector
 // @author Ahmet Arda Kavakcı
 // @license GPLv3
-// @version 2026.12.29
+// @version 2026.12.30
 // @downloadURL
 // https://raw.githubusercontent.com/bradenglund/privacy-redirector/main/privacy-redirector.user.js
 // @supportURL https://github.com/bradenglund/privacy-redirector
@@ -320,6 +320,7 @@ const Instances = {
     "redlib.cow.rip",
     "redlib.nadeko.net",
     "redlib.privadency.com",
+    "redlib.tiekoetter.com",
     "redlib.hbubli.cc",
     "redlib.utilibre.org",
   ],
