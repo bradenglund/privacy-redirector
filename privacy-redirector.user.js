@@ -60,7 +60,7 @@
 // @namespace https://github.com/bradenglund/privacy-redirector
 // @author Ahmet Arda Kavakcı
 // @license GPLv3
-// @version 2027.01.01
+// @version 2027.01.02
 // @downloadURL
 // https://raw.githubusercontent.com/bradenglund/privacy-redirector/main/privacy-redirector.user.js
 // @supportURL https://github.com/bradenglund/privacy-redirector
@@ -295,12 +295,9 @@ const Instances = {
     "intellectual.lumaeris.com",
   ],
   invidious: [
-    "inv.nadeko.net",
     "invidious.nerdvpn.de",
     "yt.chocolatemoo53.com",
     "invidious.tiekoetter.com",
-    "inv-ygg.nadeko.net",
-    "inv.nadeko.ygg",
   ],
   piped: [
     "adminforge.de",
@@ -533,6 +530,7 @@ const Instances = {
   searxng: [
     "anonsearch.win",
     "baresearch.org",
+    "boymoder.org",
     "failsearx.culturanerd.it",
     "find.xenorio.xyz",
     "grep.vim.wtf",
@@ -552,7 +550,6 @@ const Instances = {
     "search.ethibox.fr",
     "search.femboy.ad",
     "search.hbubli.cc",
-    "search.im-in.space",
     "search.incyberia.net",
     "search.inetol.net",
     "search.jeremyh.xyz",
